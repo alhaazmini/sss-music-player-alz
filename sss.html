@@ -1,0 +1,413 @@
+<!-- Created by Shyama Sundara Swaroopudu --><!doctype html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>జై శ్రీరాం — Adipurush</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&amp;family=Noto+Sans+Telugu:wght@400;600&amp;family=DM+Sans:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#080400;--saffron:#ff6b00;--saffron2:#ff9a40;
+  --gold:#d4a017;--gold2:#f0c040;--muted:#7a5c2a;
+  --dimtext:#b89050;--white:#fff8f0;
+}
+html,body{height:100%;overflow:hidden}
+body{background:var(--bg);color:var(--white);font-family:"DM Sans",sans-serif;font-weight:300;display:flex;align-items:center;justify-content:center}
+body::after{content:"";position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");pointer-events:none;z-index:9999}
+.orb{position:fixed;border-radius:50%;filter:blur(100px);pointer-events:none;z-index:0;animation:od 10s ease-in-out infinite alternate}
+.o1{width:480px;height:480px;background:rgba(255,107,0,.08);top:-150px;right:-130px}
+.o2{width:360px;height:360px;background:rgba(180,70,0,.06);bottom:-90px;left:-90px;animation-delay:-5s}
+.o3{width:240px;height:240px;background:rgba(212,160,23,.04);top:40%;left:25%;animation-delay:-2.5s}
+@keyframes od{0%{transform:translate(0,0)}100%{transform:translate(28px,18px)}}
+.screen{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .9s ease;z-index:2}
+.screen.hidden{opacity:0;pointer-events:none}
+.screen.gone{display:none}
+#s-land{text-align:center;padding:40px}
+.sw-row{display:flex;align-items:center;gap:1.4rem;width:260px;margin:0 auto 1.6rem}
+.sw-line{height:1px;flex:1;background:linear-gradient(90deg,transparent,rgba(212,160,23,.5),transparent)}
+.big-om{font-size:3.2rem;color:var(--gold2);margin-bottom:1.2rem;line-height:1;animation:pulse 3s ease-in-out infinite}
+@keyframes pulse{0%,100%{text-shadow:0 0 20px rgba(240,192,64,.2)}50%{text-shadow:0 0 50px rgba(240,192,64,.55)}}
+.land-sub{font-size:.63rem;letter-spacing:.38em;text-transform:uppercase;color:var(--muted);margin-bottom:.7rem}
+.land-title{font-family:"Cinzel",serif;font-size:clamp(2.8rem,9vw,6rem);font-weight:900;line-height:1;color:var(--white);letter-spacing:.06em;margin-bottom:.4rem}
+.land-title span{color:var(--saffron)}
+.land-movie{font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;color:var(--dimtext);margin-bottom:3.5rem}
+.open-btn{background:transparent;border:1px solid rgba(255,107,0,.35);color:var(--saffron);font-family:"DM Sans",sans-serif;font-weight:300;font-size:.74rem;letter-spacing:.32em;text-transform:uppercase;padding:16px 54px;cursor:pointer;position:relative;overflow:hidden;transition:color .4s}
+.open-btn::before{content:"";position:absolute;inset:0;background:var(--saffron);transform:translateX(-101%);transition:transform .45s cubic-bezier(.77,0,.18,1)}
+.open-btn:hover::before{transform:translateX(0)}
+.open-btn:hover{color:var(--bg)}
+.open-btn span{position:relative;z-index:1}
+#s-intro{padding:40px 20px;justify-content:flex-start;overflow-y:auto;overflow-x:hidden}
+.intro-inner{max-width:560px;width:100%;margin:auto;padding:70px 0 160px;display:flex;flex-direction:column}
+.msg-block{margin-bottom:2.8rem;opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.msg-block.vis{opacity:1;transform:translateY(0)}
+.msg-label{font-size:.58rem;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-bottom:.55rem}
+.msg-text{font-family:"Cinzel",serif;font-size:clamp(.95rem,2.5vw,1.22rem);font-weight:400;line-height:1.85;color:var(--white)}
+.cursor{display:inline-block;width:2px;height:1em;background:var(--saffron);vertical-align:middle;margin-left:2px;animation:blink .65s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+#s-player{padding:20px}
+.pw{max-width:460px;width:100%;display:flex;flex-direction:column;align-items:center}
+.np-badge{font-size:.58rem;letter-spacing:.36em;text-transform:uppercase;color:var(--muted);margin-bottom:.8rem}
+.disc-wrap{position:relative;margin-bottom:1.4rem}
+.disc{width:84px;height:84px;border-radius:50%;background:linear-gradient(135deg,#2a1000,#5a2800);border:2px solid rgba(255,107,0,.22);display:flex;align-items:center;justify-content:center;font-size:2rem}
+.disc.spin{animation:spin 8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ring{position:absolute;inset:-6px;border-radius:50%;border:1px solid rgba(212,160,23,.18);animation:rp 2.2s ease-in-out infinite}
+@keyframes rp{0%,100%{opacity:.25;transform:scale(1)}50%{opacity:.65;transform:scale(1.04)}}
+.tn{font-family:"Cinzel",serif;font-size:clamp(1.5rem,4vw,2.4rem);font-weight:700;color:var(--white);text-align:center;margin-bottom:.2rem;letter-spacing:.04em}
+.ta{font-size:.68rem;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;margin-bottom:1.6rem}
+.wv{display:flex;align-items:center;gap:2.5px;height:36px;margin-bottom:1.4rem}
+.wb{width:3px;border-radius:3px;background:rgba(255,107,0,.25);height:4px}
+.wb.on{animation:wva var(--wd,.7s) ease-in-out infinite alternate;animation-delay:var(--dl,0s)}
+@keyframes wva{from{height:4px;opacity:.25}to{height:var(--wh,24px);opacity:.9}}
+.pgw{width:100%;margin-bottom:.4rem}
+.pgb{width:100%;height:2px;background:rgba(255,255,255,.07);border-radius:4px;cursor:pointer;position:relative}
+.pgf{height:100%;background:linear-gradient(90deg,var(--saffron),var(--gold2));border-radius:4px;width:0%;position:relative}
+.pgf::after{content:"";position:absolute;right:-5px;top:50%;transform:translateY(-50%);width:10px;height:10px;border-radius:50%;background:var(--gold2);box-shadow:0 0 8px rgba(240,192,64,.45)}
+.tr{display:flex;justify-content:space-between;font-size:.62rem;color:var(--muted);margin-bottom:1.5rem}
+.cr{display:flex;align-items:center;gap:1.3rem;margin-bottom:1.6rem}
+.cb{background:transparent;border:1px solid rgba(255,107,0,.15);color:var(--muted);width:44px;height:44px;border-radius:50%;font-size:1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .3s}
+.cb:hover{border-color:rgba(255,107,0,.55);color:var(--saffron)}
+#pp{width:60px;height:60px;font-size:1.25rem;border:1px solid rgba(255,107,0,.38);color:var(--saffron)}
+#pp:hover{background:var(--saffron);color:var(--bg);border-color:var(--saffron)}
+.lb{width:100%;text-align:center;min-height:140px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35rem;padding:0 .5rem}
+.lpv,.lnx{font-family:"Noto Sans Telugu",sans-serif;font-size:.85rem;color:rgba(122,92,42,.5);line-height:1.6;min-height:1.3rem;transition:all .4s}
+.lcu{font-family:"Noto Sans Telugu",sans-serif;font-size:clamp(1.05rem,2.6vw,1.38rem);font-weight:600;color:var(--white);line-height:1.55;min-height:2rem;transition:opacity .5s,transform .5s}
+.len{font-size:.69rem;color:var(--gold);min-height:1rem;font-style:italic;transition:all .3s}
+.ltrans{font-size:.66rem;color:var(--saffron2);opacity:.75;min-height:1rem;margin-top:.05rem;transition:all .3s}
+.vr{display:flex;align-items:center;gap:.75rem;width:100%;margin-top:.7rem;padding:0 .5rem}
+.vi{font-size:.78rem;color:var(--muted)}
+input[type=range].vs{-webkit-appearance:none;flex:1;height:2px;background:rgba(255,255,255,.09);border-radius:4px;outline:none;cursor:pointer}
+input[type=range].vs::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;border-radius:50%;background:var(--gold2);cursor:pointer}
+.petal{position:fixed;pointer-events:none;z-index:50;opacity:0;animation:pf linear forwards}
+@keyframes pf{0%{opacity:.8;transform:translateY(-10px) rotate(0deg)}100%{opacity:0;transform:translateY(105vh) rotate(580deg)}}
+audio{display:none}
+</style>
+
+</head>
+<body>
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+
+<div class="screen" id="s-land">
+  <div class="sw-row">
+    <div class="sw-line"></div>
+    <svg width="32" height="32" viewbox="0 0 80 80" fill="none">
+      <rect x="34" y="6" width="12" height="68" rx="3" fill="#d4a017" />
+      <rect x="6" y="34" width="68" height="12" rx="3" fill="#d4a017" />
+      <rect x="46" y="6" width="28" height="12" rx="3" fill="#d4a017" />
+      <rect x="6" y="62" width="28" height="12" rx="3" fill="#d4a017" />
+      <rect x="6" y="6" width="12" height="28" rx="3" fill="#d4a017" />
+      <rect x="62" y="46" width="12" height="28" rx="3" fill="#d4a017" />
+      <circle cx="40" cy="40" r="5" fill="#ff6b00" />
+    </svg>
+    <div class="sw-line"></div>
+  </div>
+  <div class="big-om">ॐ</div>
+  <p class="land-sub">నమస్కారం · Namaskaram</p>
+  <h1 class="land-title">జై <span>శ్రీరాం</span></h1>
+  <p class="land-movie">Adipurush &nbsp;·&nbsp; Ajay-Atul &nbsp;·&nbsp; Telugu</p>
+  <button class="open-btn" id="startBtn"><span>ప్రారంభించండి &nbsp;🙏</span></button>
+</div>
+
+<div class="screen hidden" id="s-intro">
+  <div class="intro-inner" id="introInner"></div>
+</div>
+
+<div class="screen hidden gone" id="s-player">
+  <div class="pw">
+    <p class="np-badge">now playing</p>
+    <div class="disc-wrap">
+      <div class="disc" id="disc">🪔</div>
+      <div class="ring"></div>
+    </div>
+    <h2 class="tn">జై శ్రీరాం</h2>
+    <p class="ta">Ajay-Atul &nbsp;·&nbsp; Adipurush</p>
+    <div class="wv" id="wv"></div>
+    <div class="pgw"><div class="pgb" id="pgb"><div class="pgf" id="pgf"></div></div></div>
+    <div class="tr"><span id="tc">0:00</span><span id="tt">0:00</span></div>
+    <div class="cr">
+      <button class="cb" id="btnRew">↺</button>
+      <button class="cb" id="pp">▶</button>
+      <button class="cb" id="btnFwd">↻</button>
+    </div>
+    <div class="lb">
+      <div class="lpv" id="lp"></div>
+      <div class="lcu" id="lc">🙏</div>
+      <div class="len" id="le"></div>
+      <div class="ltrans" id="lt"></div>
+      <div class="lnx" id="ln"></div>
+    </div>
+    <div class="vr">
+      <span class="vi">🔈</span>
+      <input type="range" class="vs" id="vol" min="0" max="1" step="0.01" value="0.85">
+      <span class="vi">🔊</span>
+    </div>
+  </div>
+</div>
+<audio src="" id="aud"></audio>
+<script>
+(function(){
+  var aud = document.getElementById("aud");
+  var playing = false;
+  var curLyr = -1;
+
+  document.getElementById("vol").addEventListener("input", function(e){
+    aud.volume = parseFloat(e.target.value);
+  });
+
+  // build waveform bars
+  var wvEl = document.getElementById("wv");
+  for(var i = 0; i < 36; i++){
+    var b = document.createElement("div");
+    b.className = "wb";
+    var h = 8 + Math.random() * 28;
+    b.style.setProperty("--wh", h + "px");
+    b.style.setProperty("--wd", (0.35 + Math.random() * 0.75) + "s");
+    b.style.setProperty("--dl", (Math.random() * 0.55) + "s");
+    wvEl.appendChild(b);
+  }
+
+  function setWave(on){
+    document.querySelectorAll(".wb").forEach(function(b){
+      on ? b.classList.add("on") : b.classList.remove("on");
+    });
+  }
+
+  // lyrics — actual song lyrics mapped to real audio peaks
+  var L = [
+    {t:61.9,  p:"నీ సాయం సదా మేమున్నాం సిద్ధం",  r:"Nee Saayam Sada Memunnam Siddham",  e:"Always ready with your grace"},
+    {t:65.0,  p:"సర్వ సైన్యం సహచరులై పదా వస్తున్నాం",  r:"Sarva Sainyam Sahacharulai Pada Vasthunnam",  e:"The entire army marches alongside you"},
+    {t:71.0,  p:"సఫలం స్వామి కార్యం",  r:"Saphalam Swaami Kaaryam",  e:"Your mission shall be fulfilled, O Lord"},
+    {t:75.1,  p:"మా బలమేదంటే నీపై నమ్మకమే\nతలపున నువ్వుంటే శకలం మంగళమే\nమహిమాన్విత మంత్రం నీ నామం",  r:"Maa Balamedhante Neepai Nammakame",  e:"Our strength is faith in you — with you all is auspicious — your name the greatest mantra"},
+    {t:90.3,  p:"జై శ్రీ రాం జై శ్రీ రాం\nజై శ్రీ రాం రాజారాం",  r:"Jai Shri Ram Jai Shri Ram",  e:"Victory to Lord Rama! Hail Rama, King of Kings!"},
+    {t:99.5,  p:"జై శ్రీ రాం జై శ్రీ రాం జై శ్రీ రాం రాజారాం",  r:"Jai Shree Ram Jai Shree Ram Jai Shree Ram Raja Ram",  e:"Jai Shri Ram! Jai Shri Ram! Jai Shri Ram! Raja Ram!"},
+    {t:104.0,  p:"జై శ్రీ రాం జై శ్రీ రాం",  r:"Jai Shri Ram Jai Shri Ram",  e:"Victory to Lord Rama!"},
+    {t:107.0,  p:"జై శ్రీ రాం రాజారాం",  r:"Jai Shree Ram Raja Ram",  e:"Hail Rama, King of Kings!"},
+    {t:111.5,  p:"జై శ్రీ రాం జై శ్రీ రాం జై శ్రీ రాం జై శ్రీ రాం",  r:"Jai Shree Ram Jai Shree Ram Jai Shree Ram Jai Shree Ram",  e:"Jai Shri Ram! Jai Shri Ram! Jai Shri Ram!"},
+    {t:136.3,  p:"ధరణి మూర్చిల్లు నీ ధనసు శంకారనాదానికి యా రే హో",  r:"Dharani Murchhillu Nee Dhanasu Sankaranaadaaniki Ya Re Ho",  e:"The earth faints at the sound of your divine bow"},
+    {t:141.3,  p:"గగన గోళాలు భీతిల్లు నీ బాణ ఘాతానికి యా రే హో",  r:"Gagana Godaalu Bheethillu Nee Bana Ghaataani Ki Ya Re Ho",  e:"The skies shudder at the strike of your arrow"},
+    {t:146.3,  p:"సూర్యవంశం ప్రతాపం హో హో\nశౌర్యమే నీ స్వరూపం హో హో",  r:"Suryavamsam Prathapam Ho Ho / Shauryame Nee Swaroopam Ho Ho",  e:"Glory of the Solar dynasty! Your very form is valour!"},
+    {t:151.2,  p:"జగతికే ధర్మ దీపం నిండైన నీ విగ్రహం",  r:"Jagathike Dharma Deepam Nindaina Nee Vigraham",  e:"The lamp of righteousness — your complete divine form"},
+    {t:156.2,  p:"సాంద్రమైన తటాకం హో హో\nసాహసం నీ పతాకం హో హో",  r:"Sandramaina Tataakam / Saahasam Nee Pathakam",  e:"Deep as a sacred lake! Courage is your banner!"},
+    {t:161.2,  p:"సమర క్రీడా అతిరేకం కన్యాధ నీ రాజసం",  r:"Samara Kreeda Athirekam Kanyadha Nee Raajasam",  e:"Supreme in battle — your royal magnificence"},
+    {t:166.1,  p:"మా బలమేదంటే నీపై నమ్మకమే",  r:"Maa Balamedhante Neepai Nammakame",  e:"Our strength is only our faith in you"},
+    {t:171.1,  p:"మాతో నువ్వుంటే విజయం నిశ్చయమే",  r:"Matho Nuvvunte Vijayam Nischayame",  e:"With you beside us, victory is certain"},
+    {t:176.1,  p:"మహిమాన్విత మంత్రం నీ నామం",  r:"Mahimanvitha Mantram Nee Naamam",  e:"Your name is the most glorious mantra"},
+    {t:179.3,  p:"జై శ్రీ రాం జై శ్రీ రాం",  r:"Jai Shri Ram Jai Shri Ram",  e:"Victory to Lord Rama!"},
+    {t:182.4,  p:"జై శ్రీ రాం రాజారాం",  r:"Jai Shree Ram Raja Ram",  e:"Hail Rama, King of Kings!"},
+    {t:185.6,  p:"జై శ్రీ రాం జై శ్రీ రాం జై శ్రీ రాం రాజారాం",  r:"Jai Shree Ram Jai Shree Ram Jai Shree Ram Raja Ram",  e:"Jai Shri Ram! Jai Shri Ram! Raja Ram!"},
+    {t:188.8,  p:"జై శ్రీ రాం జై శ్రీ రాం",  r:"Jai Shri Ram Jai Shri Ram",  e:"Victory to Lord Rama!"},
+    {t:191.9,  p:"జై శ్రీ రాం రాజారాం",  r:"Jai Shree Ram Raja Ram",  e:"Hail Rama, King of Kings!"},
+    {t:195.1,  p:"జై శ్రీ రాం జై శ్రీ రాం జై శ్రీ రాం",  r:"Jai Shree Ram Jai Shree Ram Jai Shree Ram",  e:"Jai Shri Ram! Jai Shri Ram! Jai Shri Ram!"},
+    {t:198.3,  p:"జై శ్రీ రాం జై శ్రీ రాం",  r:"Jai Shri Ram Jai Shri Ram",  e:"Victory to Lord Rama!"},
+    {t:201.4,  p:"🙏 జై శ్రీరాం 🙏",  r:"Jai Shri Ram",  e:"Jai Shri Ram — always and forever"},
+  ];
+
+  function showLyric(idx){
+    if(idx < 0) idx = 0;
+    if(idx >= L.length) return;
+    var lc = document.getElementById("lc");
+    var le = document.getElementById("le");
+    var lt = document.getElementById("lt");
+    var lp = document.getElementById("lp");
+    var ln = document.getElementById("ln");
+    lc.style.opacity = "0";
+    lc.style.transform = "translateY(8px)";
+    setTimeout(function(){
+      lp.textContent = idx > 0 ? L[idx-1].p : "";
+      lc.innerHTML = L[idx].p.replace(/\n/g, '<br>');
+      le.textContent = L[idx].r;
+      lt.textContent = L[idx].e;
+      ln.textContent = idx < L.length-1 ? L[idx+1].p : "";
+      lc.style.opacity = "1";
+      lc.style.transform = "translateY(0)";
+    }, 250);
+  }
+
+  // timeupdate — sync lyrics + progress
+  aud.addEventListener("timeupdate", function(){
+    var t = aud.currentTime;
+    var dur = aud.duration || 212;
+    document.getElementById("pgf").style.width = (t / dur * 100) + "%";
+    document.getElementById("tc").textContent = fmt(t);
+    document.getElementById("tt").textContent = fmt(dur);
+
+    // Before lyrics begin, show BGM indicator
+    if(t >= 117.0 && t < 133.0){
+      if(curLyr !== -98){
+        curLyr = -98;
+        document.getElementById("lp").textContent = "";
+        document.getElementById("lc").textContent = "♪";
+        document.getElementById("le").textContent = "instrumental interlude";
+        document.getElementById("lt").textContent = "1:57 — 2:13";
+        document.getElementById("ln").textContent = "";
+      }
+      return;
+    }
+
+    if(t < 61.9){
+      if(curLyr !== -99){
+        curLyr = -99;
+        document.getElementById("lp").textContent = "";
+        document.getElementById("lc").textContent = "♪";
+        document.getElementById("le").textContent = "BGM intro — 1:04 min of buildup";
+        document.getElementById("lt").textContent = "lyrics begin at 1:01";
+        document.getElementById("ln").textContent = "";
+      }
+      return;
+    }
+
+    var idx = 0;
+    for(var i = 0; i < L.length; i++){ if(t >= L[i].t) idx = i; }
+    if(idx !== curLyr){ curLyr = idx; showLyric(idx); }
+  });
+
+  // progress bar scrub
+  document.getElementById("pgb").addEventListener("click", function(e){
+    if(!aud.duration) return;
+    var r = this.getBoundingClientRect();
+    aud.currentTime = ((e.clientX - r.left) / r.width) * aud.duration;
+  });
+
+  // play/pause
+  document.getElementById("pp").addEventListener("click", function(){
+    if(playing){
+      aud.pause(); playing = false;
+      this.textContent = "▶";
+      document.getElementById("disc").classList.remove("spin");
+      setWave(false);
+    } else {
+      aud.play(); playing = true;
+      this.textContent = "⏸";
+      document.getElementById("disc").classList.add("spin");
+      setWave(true);
+    }
+  });
+
+  document.getElementById("btnRew").addEventListener("click", function(){
+    aud.currentTime = Math.max(0, aud.currentTime - 10);
+  });
+  document.getElementById("btnFwd").addEventListener("click", function(){
+    aud.currentTime = Math.min(aud.duration || 212, aud.currentTime + 10);
+  });
+
+  aud.addEventListener("ended", function(){
+    playing = false;
+    document.getElementById("pp").textContent = "▶";
+    document.getElementById("disc").classList.remove("spin");
+    setWave(false);
+    document.getElementById("lc").textContent = "🙏 జై శ్రీరాం";
+    document.getElementById("lt").textContent = "Always and forever";
+  });
+
+  function fmt(s){
+    return Math.floor(s/60) + ":" + ("0" + Math.floor(s % 60)).slice(-2);
+  }
+
+  // intro messages
+  var msgs = [
+    {label:"నమస్కారం మిత్రులారా",         text:"Namaskaram friends! Sharing something divine — Jai Shri Ram from Adipurush."},
+    {label:"నూతన సంవత్సరం శుభాకాంక్షలు", text:"Happy New Year! May Lord Rama bless you with peace, courage and joy always."},
+    {label:"శ్రీరాముడు — జై శ్రీరాం 🙏",  text:"Lord Rama defeated darkness and showed the world that truth always triumphs. Jai Shri Ram!"}
+  ];
+  var msgIdx = 0;
+
+  function typeIt(el, text, speed, cb){
+    var i = 0;
+    el.innerHTML = "";
+    var cur = document.createElement("span");
+    cur.className = "cursor";
+    el.appendChild(cur);
+    var iv = setInterval(function(){
+      if(i < text.length){
+        el.insertBefore(document.createTextNode(text[i]), cur);
+        i++;
+      } else {
+        clearInterval(iv);
+        cur.remove();
+        if(cb) setTimeout(cb, 400);
+      }
+    }, speed);
+  }
+
+  
+  function runMsgs(){
+    var inner = document.getElementById("introInner");
+    if(msgIdx >= msgs.length){ goToPlayer(); return; }
+    var m = msgs[msgIdx];
+    var block = document.createElement("div");
+    block.className = "msg-block";
+    var lbl = document.createElement("span");
+    lbl.className = "msg-label";
+    lbl.textContent = m.label;
+    var p = document.createElement("p");
+    p.className = "msg-text";
+    block.appendChild(lbl);
+    block.appendChild(p);
+    inner.appendChild(block);
+    setTimeout(function(){
+      block.classList.add("vis");
+      block.scrollIntoView({behavior:"smooth", block:"center"});
+    }, 80);
+    setTimeout(function(){
+      typeIt(p, m.text, 8, function(){
+        msgIdx++;
+        setTimeout(runMsgs, 500);
+      });
+    }, 350);
+  }
+
+  function goToPlayer(){
+    aud.volume = 0.88;
+    aud.play().catch(function(){});
+    var si = document.getElementById("s-intro");
+    si.classList.add("hidden");
+    setTimeout(function(){
+      si.classList.add("gone");
+      var sp = document.getElementById("s-player");
+      sp.classList.remove("gone");
+      setTimeout(function(){
+        sp.classList.remove("hidden");
+        playing = true;
+        document.getElementById("pp").textContent = "⏸";
+        document.getElementById("disc").classList.add("spin");
+        setWave(true);
+        curLyr = -99;
+        document.getElementById("lc").textContent = "♪";
+        document.getElementById("le").textContent = "BGM intro — 1:04 min of buildup";
+        document.getElementById("lt").textContent = "lyrics begin at 1:01";
+        spawnPetals();
+      }, 50);
+    }, 950);
+  }
+
+  document.getElementById("startBtn").addEventListener("click", function(){
+    document.getElementById("s-land").classList.add("hidden");
+    aud.volume = 0.28;
+    aud.play().catch(function(){});
+    setTimeout(function(){
+      document.getElementById("s-land").classList.add("gone");
+      document.getElementById("s-intro").classList.remove("hidden");
+      setTimeout(runMsgs, 300);
+    }, 900);
+  });
+
+  var sparks = ["✦","✧","·","˚","*","🌸","🪔","ॐ"];
+  function spawnPetals(){
+    setInterval(function(){
+      if(!playing) return;
+      var p = document.createElement("div");
+      p.className = "petal";
+      p.textContent = sparks[Math.floor(Math.random() * sparks.length)];
+      p.style.left = Math.random() * 100 + "vw";
+      p.style.animationDuration = (5 + Math.random() * 8) + "s";
+      p.style.fontSize = (0.45 + Math.random() * 0.9) + "rem";
+      p.style.color = "hsl(" + (20 + Math.random()*35) + "," + (68+Math.random()*22) + "%," + (58+Math.random()*26) + "%)";
+      document.body.appendChild(p);
+      setTimeout(function(){ p.remove(); }, 14000);
+    }, 1300);
+  }
+
+})();
+</script>
+ </body></html>
